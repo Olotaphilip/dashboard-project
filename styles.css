@@ -1,0 +1,64 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url('fonts/roboto-font/Roboto-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    background-color: aliceblue;
+    grid-template-columns: 1fr 4fr;
+    font-family: 'Roboto';
+}
+
+.sidebar {
+    grid-area: 1 / 1 / 3 / 2;
+    background-color: rgb(32, 175, 231);
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar .logo {
+    display: flex;
+} 
+
+.logo div {
+    margin-right: 10px;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-list-icon,
+.nav-2-list-icon {
+    color: white;
+    width: 40px;
+    text-align: center;
+    margin-right: 10px;
+}
+
+.nav-list,
+.nav-2-list {
+    display: flex;
+    flex-direction: row;
+    row-gap: 60px;
+    
+}
+
+.header {
+    grid-column: 2 / 3;
+    background-color: white;
+}
