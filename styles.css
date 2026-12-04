@@ -29,6 +29,12 @@ body {
     padding: 20px;
 }
 
+.nav, .nav-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
 .sidebar .logo {
     display: flex;
 } 
@@ -48,14 +54,18 @@ body {
     width: 40px;
     text-align: center;
     margin-right: 10px;
+    fill: currentColor;
+}
+
+.nav-list-option,
+.nav-2-list-option {
+    padding-bottom: 5px;
 }
 
 .nav-list,
 .nav-2-list {
     display: flex;
-    flex-direction: row;
-    row-gap: 60px;
-    
+    align-items: center;
 }
 
 .header {
