@@ -19,6 +19,8 @@ body {
     font-family: 'Roboto';
 }
 
+/* below are the styling rules for the sidebar section carrying the nav*/
+
 .sidebar {
     grid-area: 1 / 1 / 3 / 2;
     background-color: rgb(32, 175, 231);
@@ -70,6 +72,8 @@ body {
     align-items: center;
 }
 
+/*Below are the styling rules for the header section*/
+
 .header {
     grid-column: 2 / 3;
     background-color: white;
@@ -90,6 +94,7 @@ body {
     grid-column: 4 / 5;
     display: flex;
     justify-content: flex-end;
+    gap: 25px;
     margin-right: 40px;
 }
 
@@ -130,7 +135,7 @@ body {
     grid-column: 2 / 1 / 3 / 3;
     display: flex;
     align-items: center;
-    margin-left: -20px;
+    gap: 13px;
 }
 
 .search-icon {
@@ -154,37 +159,41 @@ body {
     background-color: aliceblue;
 }
 
-.header-logo-1 {
-    margin-top: -10px;
-}
-
 .bell-icon {
     text-align: end;
 }
 
-.header-logo-2-text div,
-.header-logo-2-text p {
+.header-logo-2-text div {
     width: 200px;
-    margin-left: -12px;
     font-weight: 600;
+}
+
+.header-logo-2-text p {
+    font-size: 10px;
+    font-weight: 600;
+    margin-bottom: 3px;
 }
 
 .main-content-title {
     grid-column: 1 / 2;
     font-weight: 600;
+    margin-bottom: 10px;
 }
 
 .announcement-title {
     grid-column: 2 / 3;
     grid-row: 1 / 4;
     font-weight: 600;
+    margin-bottom: 10px;
 }
+
+/*Below are the styling rules for the main content section*/
 
 .content-wrapper {
     display: grid;
     grid-template-columns: 3fr 1fr;
-    padding: 25px 12px 40px 10px;
-    gap: 10px;
+    padding: 25px 20px 40px 15px;
+    column-gap: 20px;
 }
 
 .main-content {
@@ -195,9 +204,11 @@ body {
     gap: 20px;
 }
 
+/*The below rules styles the right side of the content*/
+
 .right-side-content {
     grid-column: 2 / 3;
-    grid-row: 2 ;
+    grid-row: 2 / 3;
     display: flex;
     flex-direction: column;
 }
@@ -215,6 +226,11 @@ body {
     box-shadow: 0.2px 0.4px 8px -2px gray;
 }
 
+.right-side-content .announcement-div {
+    padding-top: 14.8px;
+    padding-bottom: 14.8px;
+}
+
 .announcement-section {
     padding: 10px 0px 10px 0px;
     border-bottom: 1px solid gray;
@@ -224,8 +240,11 @@ body {
     border: none;
 }
 
-.announcement-header {
+.announcement-header,
+.trending-section-text-header {
     font-weight: 600;
+    font-size: 13px;
+    margin-bottom: 2px;
 }
 
 .announcement-text {
@@ -247,7 +266,10 @@ body {
 
 .trending-section-text-body {
     color: gray;
+    font-size: 13px;
 }
+
+/*The below rules styles the main content cards*/
 
 .card {
     background-color: white;
