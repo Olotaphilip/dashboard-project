@@ -233,6 +233,22 @@ body {
     color: gray;
 }
 
+.trending-div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.trending-section {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.trending-section-text-body {
+    color: gray;
+}
+
 .card {
     background-color: white;
     border-radius: 10px;
