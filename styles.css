@@ -198,6 +198,39 @@ body {
 .right-side-content {
     grid-column: 2 / 3;
     grid-row: 2 ;
+    display: flex;
+    flex-direction: column;
+}
+
+.right-side-content h3 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.announcement-div,
+.trending-div {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0.2px 0.4px 8px -2px gray;
+}
+
+.announcement-section {
+    padding: 10px 0px 10px 0px;
+    border-bottom: 1px solid gray;
+}
+
+.announcement-section.last {
+    border: none;
+}
+
+.announcement-header {
+    font-weight: 600;
+}
+
+.announcement-text {
+    font-size: 12px;
+    color: gray;
 }
 
 .card {
@@ -220,4 +253,8 @@ body {
     gap: 20px;
     padding-right: 15px;
     margin-top: auto;
+}
+
+.card-text {
+    color: rgb(116, 116, 116);
 }
